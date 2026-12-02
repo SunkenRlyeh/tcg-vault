@@ -1,4 +1,4 @@
-const CACHE_NAME = 'tcg-vault-v184';
+const CACHE_NAME = 'tcg-vault-v185';
 const IMAGE_CACHE = 'tcgvault-images-v1';
 const ASSETS = [
   './',
