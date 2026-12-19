@@ -1,3 +1,3 @@
-Last price sync: 2026-12-18T03:25:07.448Z
-One Piece: matched 1033/3079, changed 342, cleared 0
-Gundam: merged 0 runtime-only card(s), matched 1758/2024, changed 545, cleared 0
+Last price sync: 2026-12-19T03:19:08.425Z
+One Piece: matched 1033/3079, changed 317, cleared 0
+Gundam: merged 0 runtime-only card(s), matched 1758/2024, changed 464, cleared 0
